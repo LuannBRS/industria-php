@@ -5,6 +5,6 @@
     private $nome;
     private $matricula;
     private $cargo;
+    private $email;
 
-    
  }
