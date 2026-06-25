@@ -4,6 +4,7 @@
     private $id;
     private $nome;
     private $matricula;
+    private $cargo;
 
     
  }
